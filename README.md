@@ -117,13 +117,6 @@ Missing values and duplicates were added on purpose to demonstrate cleaning.
 
 The final dataset has 2,000 rows and 64 columns.
 
-## 🚀 How to Run
-```bash
-pip install pandas numpy matplotlib seaborn scikit-learn ydata-profiling notebook
-jupyter notebook main.ipynb
-```
-Set `path = "data/"` in the loading cell first.
-
 ## 🛠️ Tools Used
 Python · pandas · NumPy · Matplotlib · Seaborn · scikit-learn · ydata-profiling · SQLite · Jupyter
 
